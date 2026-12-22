@@ -1,0 +1,287 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Support · PhotoVault</title>
+<meta name="description" content="Help with PhotoVault: forgot your pattern, moving to a new iPhone, encrypted iCloud backup, decoy and duress vaults, and disguising the app icon.">
+<link rel="canonical" href="https://magsystech2.github.io/photovault-site/support.html">
+<meta name="apple-itunes-app" content="app-id=6850434224">
+<meta property="og:type" content="website">
+<meta property="og:title" content="PhotoVault Support">
+<meta property="og:description" content="Forgot your pattern, new iPhone, backup, decoy vaults and more.">
+<meta property="og:url" content="https://magsystech2.github.io/photovault-site/support.html">
+<meta property="og:image" content="https://magsystech2.github.io/photovault-site/assets/icon-512.png">
+<link rel="icon" href="assets/favicon.png" type="image/png">
+<link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+<link rel="stylesheet" href="assets/site.css">
+<!--FAQ_SCHEMA-->
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@type": "FAQPage",
+ "mainEntity": [
+  {
+   "@type": "Question",
+   "name": "I forgot my pattern. How do I get into my vault?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Use the vault's 9-word recovery phrase. On the unlock screen, tap Use recovery phrase, type the 9 words (the first 4 letters of each word are enough), tap Open vault, then choose a new pattern. Everything in the vault is still there. To make sure your phrase works before you need it, open the vault and go to Settings › Check recovery phrase."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "I lost both my pattern and my recovery phrase. Can you unlock my vault?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "No. Your vault is encrypted with keys that only your pattern or your phrase can unlock, and we never have a copy of either. That's what keeps anyone else out, including us, so there's no back door or reset. If you still remember the pattern, open the vault and choose Settings › Check recovery phrase to see the phrase is right, and write it down somewhere safe."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "How do I change a vault's pattern?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Open the vault, then go to Settings › Change pattern for this vault. Each pattern opens exactly one vault, so pick one that doesn't already open another vault."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "How do I move my vaults to a new iPhone?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Make sure each vault shows a recent backup on the old iPhone (Settings › Backup & Recovery). On the new iPhone, sign in with the same Apple Account, install PhotoVault, tap Use recovery phrase and enter the vault's 9 words. PhotoVault finds the encrypted backup in your iCloud, restores the vault and asks you for a new pattern. Repeat for each vault. If you moved everything with Apple's iPhone-to-iPhone transfer, your vaults come over too, but your patterns don't work yet: they're tied to the old iPhone's Secure Enclave. The app shows a New iPhone? card. Open each vault once with its recovery phrase, then choose a pattern for the new iPhone."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "Is my vault backed up?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Backup is on for every new vault. Open the vault and go to Settings › Backup & Recovery to see how many items are backed up and when the last backup ran. It needs you to be signed in to iCloud with enough free iCloud storage. Everything is encrypted on your iPhone before it's uploaded to your own private iCloud database, so neither Apple nor we can read it. The same screen has Check All Files, which decrypts every file to make sure none are damaged and restores damaged ones from your backup."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "Can I turn backup off?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Yes, for each vault in Settings › Backup & Recovery. Without a backup, the vault exists only on that iPhone: if the iPhone is lost or the app is deleted, the vault can't be restored, even with the recovery phrase."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "How do I get my photos out of PhotoVault?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Open a photo and use the share button to save or send it. To save a whole vault, go to Settings › Export everything; it decrypts the vault into a folder you save in the Files app. Export always works, with or without Pro."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "How do I make a decoy vault?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Lock PhotoVault and draw a pattern you haven't used. The app says no vault opens with that pattern and offers Create a new vault with this pattern. Set it up and put harmless photos in it. PhotoVault never shows a list of vaults, so nobody can tell how many you have or which one is real. If you plan to open a decoy under pressure, leave Face ID off: Face ID opens your main vault without a pattern."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "What is a duress vault?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "A duress vault is a decoy vault with one extra effect: drawing its pattern opens it normally, and every other vault on the iPhone is erased at the same moment, with nothing shown on screen. Erased vaults come back only with their recovery phrase from their encrypted iCloud backup; without a backup they're gone for good. To set one up, open the decoy vault and go to Settings › Duress vault. Face ID is turned off for the duress vault. The duress vault is part of PhotoVault Pro."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "What are break-in alerts?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Turn them on in Settings › Break-in alerts. After 3 wrong patterns in a row, PhotoVault silently takes a photo with the front camera and shows it, with the time and number of tries, the next time you open a vault. Break-in photos are encrypted and stay on your iPhone."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "How do I change PhotoVault's app icon?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Open a vault and go to Settings › App icon. The Notes icon is free; Calculator, Printer, Weather, Flashlight, Compass, Scanner, Converter and Timer come with Pro. iOS shows a short notice when an icon changes. Every icon still opens PhotoVault and asks for your pattern."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "Can I change the name under the icon?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "iOS always shows \"PhotoVault\" under the app's own icon. Instead, you can add a Shortcuts bookmark that opens PhotoVault with any name and picture, and move the real icon to the App Library. Settings › App icon › Change the name under the icon walks you through it and has disguise pictures to save. Our guide how to hide an app on your iPhone Home Screen covers this and Apple's own options."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "Why are my screenshots of PhotoVault black?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "That's \"Block screenshots and recordings\" in Settings. It keeps the app out of screenshots, screen recordings and AirPlay mirroring. Turn it off if you need a screenshot."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "Do the photos I import stay in my Photos app?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "After an import, PhotoVault offers to delete the originals from Photos once the encrypted copies are saved; iOS asks you to confirm. Deleted originals then sit in the Photos app's Recently Deleted album for up to 30 days, so empty it there too. See how to hide photos from the Photos app."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "What's free and what's in Pro?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Free holds up to 200 photos and 20 videos and includes encryption, decoy vaults, backup, break-in alerts, the secure camera and the Notes icon. Pro removes the limits and adds the duress vault and all disguise icons, as a yearly subscription with a 7-day free trial or a one-time lifetime purchase. Limits only apply to adding: everything already in your vault stays viewable and exportable, with or without Pro."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "I bought Pro but it isn't showing.",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Make sure you're signed in with the Apple Account you bought it with, then open a vault and tap Settings › Restore purchases. To manage or cancel the yearly plan, go to Settings › [your name] › Subscriptions in the Settings app."
+   }
+  }
+ ]
+}
+</script>
+<!--/FAQ_SCHEMA-->
+</head>
+<body>
+<nav class="site-nav">
+  <a class="brand" href="./"><img src="assets/favicon.png" alt="" width="28" height="28">PhotoVault</a>
+  <a href="guides/">Guides</a>
+  <a href="support.html">Support</a>
+  <a href="privacy.html">Privacy</a>
+</nav>
+<main>
+  <h1>Support</h1>
+  <p class="lead">Answers to the questions people ask most. Still stuck? Email <a href="mailto:magsystech@gmail.com">magsystech@gmail.com</a> and we'll get back to you.</p>
+  <div class="note"><p><strong>Never send anyone your pattern or recovery phrase,</strong> including us. We can't use it, and we'll never ask for it.</p></div>
+
+  <h2>Patterns and recovery</h2>
+  <details class="faq">
+    <summary>I forgot my pattern. How do I get into my vault?</summary>
+    <div class="answer">
+      <p>Use the vault's 9-word recovery phrase. On the unlock screen, tap <strong>Use recovery phrase</strong>, type the 9 words (the first 4 letters of each word are enough), tap <strong>Open vault</strong>, then choose a new pattern. Everything in the vault is still there.</p>
+      <p>To make sure your phrase works before you need it, open the vault and go to Settings › Check recovery phrase.</p>
+    </div>
+  </details>
+  <details class="faq">
+    <summary>I lost both my pattern and my recovery phrase. Can you unlock my vault?</summary>
+    <div class="answer">
+      <p>No. Your vault is encrypted with keys that only your pattern or your phrase can unlock, and we never have a copy of either. That's what keeps anyone else out, including us, so there's no back door or reset. If you still remember the pattern, open the vault and choose Settings › Check recovery phrase to see the phrase is right, and write it down somewhere safe.</p>
+    </div>
+  </details>
+  <details class="faq">
+    <summary>How do I change a vault's pattern?</summary>
+    <div class="answer">
+      <p>Open the vault, then go to Settings › Change pattern for this vault. Each pattern opens exactly one vault, so pick one that doesn't already open another vault.</p>
+    </div>
+  </details>
+
+  <h2>New iPhone and backup</h2>
+  <details class="faq">
+    <summary>How do I move my vaults to a new iPhone?</summary>
+    <div class="answer">
+      <p>Make sure each vault shows a recent backup on the old iPhone (Settings › Backup &amp; Recovery). On the new iPhone, sign in with the same Apple Account, install PhotoVault, tap <strong>Use recovery phrase</strong> and enter the vault's 9 words. PhotoVault finds the encrypted backup in your iCloud, restores the vault and asks you for a new pattern. Repeat for each vault.</p>
+      <p>If you moved everything with Apple's iPhone-to-iPhone transfer, your vaults come over too, but your patterns don't work yet: they're tied to the old iPhone's Secure Enclave. The app shows a <strong>New iPhone?</strong> card. Open each vault once with its recovery phrase, then choose a pattern for the new iPhone.</p>
+    </div>
+  </details>
+  <details class="faq">
+    <summary>Is my vault backed up?</summary>
+    <div class="answer">
+      <p>Backup is on for every new vault. Open the vault and go to Settings › Backup &amp; Recovery to see how many items are backed up and when the last backup ran. It needs you to be signed in to iCloud with enough free iCloud storage. Everything is encrypted on your iPhone before it's uploaded to your own private iCloud database, so neither Apple nor we can read it.</p>
+      <p>The same screen has <strong>Check All Files</strong>, which decrypts every file to make sure none are damaged and restores damaged ones from your backup.</p>
+    </div>
+  </details>
+  <details class="faq">
+    <summary>Can I turn backup off?</summary>
+    <div class="answer">
+      <p>Yes, for each vault in Settings › Backup &amp; Recovery. Without a backup, the vault exists only on that iPhone: if the iPhone is lost or the app is deleted, the vault can't be restored, even with the recovery phrase.</p>
+    </div>
+  </details>
+  <details class="faq">
+    <summary>How do I get my photos out of PhotoVault?</summary>
+    <div class="answer">
+      <p>Open a photo and use the share button to save or send it. To save a whole vault, go to Settings › Export everything; it decrypts the vault into a folder you save in the Files app. Export always works, with or without Pro.</p>
+    </div>
+  </details>
+
+  <h2>Decoy and duress vaults</h2>
+  <details class="faq">
+    <summary>How do I make a decoy vault?</summary>
+    <div class="answer">
+      <p>Lock PhotoVault and draw a pattern you haven't used. The app says no vault opens with that pattern and offers <strong>Create a new vault with this pattern</strong>. Set it up and put harmless photos in it. PhotoVault never shows a list of vaults, so nobody can tell how many you have or which one is real.</p>
+      <p>If you plan to open a decoy under pressure, leave Face ID off: Face ID opens your main vault without a pattern.</p>
+    </div>
+  </details>
+  <details class="faq">
+    <summary>What is a duress vault?</summary>
+    <div class="answer">
+      <p>A duress vault is a decoy vault with one extra effect: drawing its pattern opens it normally, and every other vault on the iPhone is erased at the same moment, with nothing shown on screen. Erased vaults come back only with their recovery phrase from their encrypted iCloud backup; without a backup they're gone for good. To set one up, open the decoy vault and go to Settings › Duress vault. Face ID is turned off for the duress vault. The duress vault is part of PhotoVault Pro.</p>
+    </div>
+  </details>
+  <details class="faq">
+    <summary>What are break-in alerts?</summary>
+    <div class="answer">
+      <p>Turn them on in Settings › Break-in alerts. After 3 wrong patterns in a row, PhotoVault silently takes a photo with the front camera and shows it, with the time and number of tries, the next time you open a vault. Break-in photos are encrypted and stay on your iPhone.</p>
+    </div>
+  </details>
+
+  <h2>Disguise</h2>
+  <details class="faq">
+    <summary>How do I change PhotoVault's app icon?</summary>
+    <div class="answer">
+      <p>Open a vault and go to Settings › App icon. The Notes icon is free; Calculator, Printer, Weather, Flashlight, Compass, Scanner, Converter and Timer come with Pro. iOS shows a short notice when an icon changes. Every icon still opens PhotoVault and asks for your pattern.</p>
+    </div>
+  </details>
+  <details class="faq">
+    <summary>Can I change the name under the icon?</summary>
+    <div class="answer">
+      <p>iOS always shows "PhotoVault" under the app's own icon. Instead, you can add a Shortcuts bookmark that opens PhotoVault with any name and picture, and move the real icon to the App Library. Settings › App icon › Change the name under the icon walks you through it and has disguise pictures to save. Our guide <a href="guides/hide-app-iphone-home-screen/">how to hide an app on your iPhone Home Screen</a> covers this and Apple's own options.</p>
+    </div>
+  </details>
+  <details class="faq">
+    <summary>Why are my screenshots of PhotoVault black?</summary>
+    <div class="answer">
+      <p>That's "Block screenshots and recordings" in Settings. It keeps the app out of screenshots, screen recordings and AirPlay mirroring. Turn it off if you need a screenshot.</p>
+    </div>
+  </details>
+
+  <h2>Importing and Pro</h2>
+  <details class="faq">
+    <summary>Do the photos I import stay in my Photos app?</summary>
+    <div class="answer">
+      <p>After an import, PhotoVault offers to delete the originals from Photos once the encrypted copies are saved; iOS asks you to confirm. Deleted originals then sit in the Photos app's Recently Deleted album for up to 30 days, so empty it there too. See <a href="guides/hide-photos-from-photos-app/">how to hide photos from the Photos app</a>.</p>
+    </div>
+  </details>
+  <details class="faq">
+    <summary>What's free and what's in Pro?</summary>
+    <div class="answer">
+      <p>Free holds up to 200 photos and 20 videos and includes encryption, decoy vaults, backup, break-in alerts, the secure camera and the Notes icon. Pro removes the limits and adds the duress vault and all disguise icons, as a yearly subscription with a 7-day free trial or a one-time lifetime purchase. Limits only apply to adding: everything already in your vault stays viewable and exportable, with or without Pro.</p>
+    </div>
+  </details>
+  <details class="faq">
+    <summary>I bought Pro but it isn't showing.</summary>
+    <div class="answer">
+      <p>Make sure you're signed in with the Apple Account you bought it with, then open a vault and tap Settings › Restore purchases. To manage or cancel the yearly plan, go to Settings › [your name] › Subscriptions in the Settings app.</p>
+    </div>
+  </details>
+
+  <h2>Contact</h2>
+  <p>Email <a href="mailto:magsystech@gmail.com">magsystech@gmail.com</a>. Tell us your iPhone model, iOS version and PhotoVault version (in the app's Settings › About), and what happened. Please don't include your pattern, recovery phrase or private photos.</p>
+</main>
+<footer>
+  <a href="./">Home</a><a href="guides/">Guides</a><a href="privacy.html">Privacy Policy</a>
+  <p>PhotoVault</p>
+</footer>
+</body>
+</html>

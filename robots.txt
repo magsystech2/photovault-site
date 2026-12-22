@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://magsystech2.github.io/photovault-site/sitemap.xml
