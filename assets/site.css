@@ -90,3 +90,11 @@ footer a { margin-right: 16px; text-decoration: none; }
   .sticky-cta span { flex: 1; font-size: 15px; font-weight: 600; }
   .sticky-cta a.get { background: var(--accent); color: #fff; text-decoration: none; font-weight: 600; padding: 8px 16px; border-radius: 999px; font-size: 15px; }
 }
+
+/* Step-by-step screenshots in how-to guides. */
+.steps .shot { display: block; margin: 10px 0 18px; }
+.steps .shot img { display: block; width: 240px; max-width: 70vw; border-radius: 26px; border: 1px solid var(--line);
+  box-shadow: 0 6px 20px rgba(0,0,0,.08); }
+.steps .shots { display: flex; flex-wrap: wrap; gap: 14px; margin: 10px 0 18px; }
+.steps .shots .shot { margin: 0; }
+.steps .shots .shot img { width: 200px; }
