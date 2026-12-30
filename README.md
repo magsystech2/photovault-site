@@ -1,7 +1,9 @@
 # PhotoVault website
 
-The website, privacy policy, support page and guides of PhotoVault, an encrypted photo vault for iPhone:
+The website, privacy policy and support page of PhotoVault, an encrypted photo vault for iPhone:
 https://magsystech2.github.io/photovault-site/
+
+The guides moved to https://magsystech.com/albumvault-pro/guides/
 
 Get it on the App Store: https://apps.apple.com/app/id6850434224
 
